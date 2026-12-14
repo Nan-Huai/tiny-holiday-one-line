@@ -1,0 +1,1 @@
+{"description":"One tiny invented holiday for today in a single line of at most 140 characters.","license":"MIT","name":"tiny-holiday-one-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
